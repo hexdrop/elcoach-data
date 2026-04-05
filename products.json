@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Whey Protein",
+    "price": 950,
+    "old_price": 1200,
+    "discount": 25,
+    "link": "https://amazon.com/product1"
+  },
+  {
+    "name": "Creatine",
+    "price": 500,
+    "old_price": 700,
+    "discount": 30,
+    "link": "https://amazon.com/product2"
+  }
+]
